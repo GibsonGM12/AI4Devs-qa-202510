@@ -48,5 +48,9 @@
       "last 1 firefox version",
       "last 1 safari version"
     ]
+  },
+  "devDependencies": {
+    "cypress": "^15.9.0",
+    "cypress-real-events": "^1.15.0"
   }
 }
