@@ -117,3 +117,8 @@ Escribe una prueba que:
 
 ## Si tienes dudas (IMPORTANTE)
 Puedes preguntarme si hay alguna duda
+
+
+
+### Fix de errores ###
+Todos los errores los arregle mediante capturas de pantalla de cypress, y a la brevedad los corrigio.
